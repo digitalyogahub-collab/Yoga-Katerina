@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O mně – Jóga seberozvoje</title>
+  <meta name="description" content="Jóga seberozvoje je platforma zaměřená na jógu jako nástroj pro sebepoznání, zklidnění, regulaci nervového systému a návrat k sobě samému.">
+  <link rel="icon" href="https://jogaseberozvoje.cz/wp-content/uploads/2025/06/cropped-joga-seberozvoje-1-32x32.png" sizes="32x32" />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <div class="jsr-header-wrap" id="jsrHeaderWrap">
+    <div class="jsr-header-shell">
+      <header class="jsr-header" id="jsrHeader">
+        <div class="jsr-brand">
+          <a href="index.html" aria-label="Jóga seberozvoje Home">
+            <img src="https://jogaseberozvoje.cz/wp-content/uploads/2026/04/w.png" alt="Jóga seberozvoje Logo">
+          </a>
+        </div>
+
+        <nav class="jsr-nav" aria-label="Primary Navigation">
+          <div class="jsr-menu">
+            <a href="index.html">Home</a>
+
+            <div class="jsr-menu-drop">
+              <a href="about.html#jsrAboutFinal">About</a>
+              <div class="jsr-dropdown">
+                <a href="about.html#jsrAboutFinal">About Katerina</a>
+                <a href="about.html#jsrMethodSection">About Yoga (I Teach)</a>
+                <a href="about.html#jsrBenefitsSection">How I Work</a>
+              </div>
+            </div>
+
+            <div class="jsr-menu-drop">
+              <a href="services.html">Services</a>
+              <div class="jsr-dropdown">
+                <a href="services.html">1:1 Sessions</a>
+                <a href="services.html">Classes</a>
+                <a href="services.html">Courses</a>
+                <a href="services.html">Workshops & Events</a>
+              </div>
+            </div>
+
+            <a href="about.html#jsrBenefitsSection">Free Practice</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+          </div>
+
+          <a href="contact.html" class="jsr-cta" aria-label="Book a Taster Session">
+            <span>Book a Taster Session</span>
+          </a>
+          <div class="jsr-lang-switcher">
+            <span class="jsr-lang-link active">EN</span>
+            <span class="jsr-lang-divider">|</span>
+            <a href="cs/about.html" class="jsr-lang-link">CS</a>
+          </div>
+        </nav>
+
+        <button class="jsr-mobile-toggle" id="jsrMobileToggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="jsrMobilePanel">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+
+      <div class="jsr-mobile-panel" id="jsrMobilePanel">
+        <div class="jsr-mobile-inner">
+          <a href="index.html" class="jsr-mobile-link">
+            <span>Home</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+
+          <div class="jsr-mobile-drop">
+            <button type="button" class="jsr-mobile-link jsr-mobile-drop-toggle" aria-expanded="false">
+              <span>About</span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+
+            <div class="jsr-mobile-sub">
+              <a href="about.html#jsrAboutFinal">
+                <span>About Katerina</span>
+              </a>
+              <a href="about.html#jsrMethodSection">
+                <span>About Yoga (I Teach)</span>
+              </a>
+              <a href="about.html#jsrBenefitsSection">
+                <span>How I Work</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="jsr-mobile-drop">
+            <button type="button" class="jsr-mobile-link jsr-mobile-drop-toggle" aria-expanded="false">
+              <span>Services</span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+
+            <div class="jsr-mobile-sub">
+              <a href="services.html">
+                <span>1:1 Sessions</span>
+              </a>
+              <a href="services.html">
+                <span>Classes</span>
+              </a>
+              <a href="services.html">
+                <span>Courses</span>
+              </a>
+              <a href="services.html">
+                <span>Workshops & Events</span>
+              </a>
+            </div>
+          </div>
+
+          <a href="about.html#jsrBenefitsSection" class="jsr-mobile-link">
+            <span>Free Practice</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+
+          <a href="blog.html" class="jsr-mobile-link">
+            <span>Blog</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+
+          <a href="contact.html" class="jsr-mobile-link">
+            <span>Contact</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+
+          <a href="contact.html" class="jsr-cta jsr-mobile-cta" aria-label="Book a Taster Session">
+            <span>Book a Taster Session</span>
+          </a>
+          <div class="jsr-mobile-lang">
+            <span class="active">EN</span>
+            <span class="divider">|</span>
+            <a href="cs/about.html">CS</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <section class="kh-about-page" aria-label="About Katerina Hlavickova">
+    <div class="kh-container">
+
+    <!-- HERO -->
+    <div class="kh-section">
+      <div class="kh-hero-grid">
+        <div class="kh-hero-content kh-reveal kh-delay-1">
+          <span class="kh-eyebrow">About Katerina</span>
+          <h1 class="kh-title">I help people find their way back to themselves.</h1>
+          <div class="kh-accent-line"></div>
+          <p class="kh-subtitle">
+            Not through pushing harder. Through slowing down, breathing, and learning to listen to what your body and heart have been saying all along.
+          </p>
+
+          <div class="kh-tags">
+            <span class="kh-tag">Yoga</span>
+            <span class="kh-tag">Breathwork</span>
+            <span class="kh-tag">Self-Inquiry</span>
+            <span class="kh-tag">Prague & Online</span>
+          </div>
+
+          <di
+          </div>
+        </div>
+
+        <div class="kh-hero-media kh-reveal kh-delay-2">
+          <div class="kh-hero-photo-wrap">
+            <!-- Replace image URL below with your actual portrait -->
+            <img decoding="async" class="kh-hero-photo" src="https://jogaseberozvoje.cz/wp-content/uploads/2026/04/316A0245_1_11zon-scaled-e1776710004326.jpg" alt="Katerina Hlavickova portrait">
+            <div class="kh-glow"></div>
+            <div class="kh-photo-overlay"></div>
+          </div>
+          <div class="kh-scroll-card">
+            <span>About Katerina</span>
+            <strong>Natural, warm, human presence rooted in yoga, breath, and inner work.</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+
+    <!-- TRAINING AND LINEAGE -->
+    <section id="jsrAboutFinal">
+    <div class="jsrA-wrap">
+      <div class="jsrA-grid">
+        <!-- LEFT IMAGE -->
+        <div class="jsrA-left">
+          <div class="jsrA-imgWrap">
+            <span class="jsrA-corner"></span>
+            <div class="jsrA-img">
+              <img decoding="async" src="https://jogaseberozvoje.cz/wp-content/uploads/2026/06/DSC_9415-2.jpg" alt="Katerina">
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT CONTENT -->
+        <div class="jsrA-right">
+          <div class="jsrA-kicker">About Katerina</div>
+          <h2 class="jsrA-title">
+            Meet <span>Katerina</span>
+          </h2>
+          <div class="jsrA-line"></div>
+          <div class="jsrA-text">
+            <p>
+              My work is rooted in <strong>yoga, breath, self-inquiry</strong>, and the belief that what you are searching for is already within you.
+            </p>
+            <p>
+              I create spaces where you can soften, listen, and reconnect with yourself — <strong>gently, honestly, and without pressure.</strong>
+            </p>
+          </div>
+          <div class="jsrA-tags">
+            <span>Yoga</span>
+            <span>Breath</span>
+            <span>Self-Inquiry</span>
+            <span>Prague & Online</span>
+          </div>
+          <div class="jsrA-btnWrap">
+            <a href="contact.html" class="jsrA-btn">Read My Story</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method Section -->
+    <!-- TRAINING AND LINEAGE -->
+    <div class="kh-section">
+      <div class="kh-center-head kh-reveal kh-delay-1">
+        <span class="kh-eyebrow">Training and Lineage</span>
+        <h2 class="kh-section-title">Rooted in tradition. Grounded in lived experience.</h2>
+      </div>
+
+      <div class="kh-timeline">
+        <div class="kh-time-item kh-reveal kh-delay-1">
+          <div class="kh-time-dot"></div>
+          <div>
+            <h3 class="kh-time-title">Classical Yoga Training</h3>
+            <p class="kh-list-text">Intensive study with a guru in India — traditional hatha yoga, pranayama, philosophy, and the eight limbs of Patanjali's yoga system.</p>
+          </div>
+        </div>
+
+        <div class="kh-time-item kh-reveal kh-delay-2">
+          <div class="kh-time-dot"></div>
+          <div>
+            <h3 class="kh-time-title">Long-term Mentorship</h3>
+            <p class="kh-list-text">Ongoing guidance from a long-time European teacher — bridging classical practice with contemporary life and psychological depth.</p>
+          </div>
+        </div>
+
+        <div class="kh-time-item kh-reveal kh-delay-3">
+          <div class="kh-time-dot"></div>
+          <div>
+            <h3 class="kh-time-title">Breathwork and Somatic Practice</h3>
+            <p class="kh-list-text">Specialised study in pranayama, nervous system regulation, and somatic approaches to stress and tension.</p>
+          </div>
+        </div>
+
+        <div class="kh-time-item kh-reveal kh-delay-4">
+          <div class="kh-time-dot"></div>
+          <div>
+            <h3 class="kh-time-title">Ayurvedic Lifestyle Principles</h3>
+            <p class="kh-list-text">Practical integration of Ayurvedic daily rhythms, seasonal guidance, and nourishment principles as tools for sustainable inner balance.</p>
+          </div>
+        </div>
+
+        <div class="kh-time-item kh-reveal kh-delay-5">
+          <div class="kh-time-dot"></div>
+          <div>
+            <h3 class="kh-time-title">Self-Inquiry Methods</h3>
+            <p class="kh-list-text">Reflective practices drawn from yoga philosophy, journaling tradition, and values-based work — for conscious life orientation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+
+    <!-- BRAND VALUES -->
+    <section class="jsr-method-section" id="jsrMethodSection">
+    <div class="jsr-method-shell">
+      <div class="jsr-method-grid">
+        <!-- LEFT CONTENT -->
+        <div class="jsr-method-left">
+          <div class="jsr-method-kicker">The Jóga seberozvoje Method</div>
+          <h2 class="jsr-method-title">Yoga that goes beyond the mat.</h2>
+          <div class="jsr-method-divider"></div>
+          <div class="jsr-method-subtitle">
+            This is not yoga as exercise. This is yoga as a <span class="jsr-accent">way of knowing yourself.</span>
+          </div>
+          <div class="jsr-method-copy">
+            Through movement, breath, and reflection, the practice becomes a path back to your body, your rhythm, and your own inner guidance. It is a gentle but deeply transformative process that helps you <strong>release tension</strong>, <strong>regulate your nervous system</strong>, and return to a more conscious way of living.
+          </div>
+          <ul class="jsr-method-points">
+            <li><i></i><span>Reconnect with your body through slow, intelligent movement and somatic awareness.</span></li>
+            <li><i></i><span>Use the breath as a practical tool for calm, clarity, and emotional balance.</span></li>
+            <li><i></i><span>Create space for reflection, so daily life starts to feel more honest, grounded, and aligned.</span></li>
+          </ul>
+          <div class="jsr-method-mini">
+            <span>Body</span>
+            <span>Breath</span>
+            <span>Reflection</span>
+            <span>Prague & Online</span>
+          </div>
+        </div>
+
+        <!-- RIGHT VISUAL / CARDS -->
+        <div class="jsr-method-right">
+          <div class="jsr-method-stage">
+            <div class="jsr-method-cards">
+              <article class="jsr-method-card">
+                <div class="jsr-method-card-head">
+                  <div class="jsr-method-icon">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 4C9.2 7.8 8 10 8 13.1A4 4 0 0 0 12 17a4 4 0 0 0 4-3.9c0-3.1-1.2-5.3-4-9.1Z" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path d="M12 17v3" stroke-width="1.6" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <h3>Body</h3>
+                </div>
+                <p>Gentle movement and somatic awareness to release tension and reconnect with your physical self.</p>
+              </article>
+
+              <article class="jsr-method-card">
+                <div class="jsr-method-card-head">
+                  <div class="jsr-method-icon">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M6 13c1.2-2.1 3.1-3.2 6-3.2s4.8 1.1 6 3.2" stroke-width="1.6" stroke-linecap="round"/>
+                      <path d="M8 16.5c1-.9 2.3-1.4 4-1.4s3 .5 4 1.4" stroke-width="1.6" stroke-linecap="round"/>
+                      <path d="M12 4v3.2" stroke-width="1.6" stroke-linecap="round"/>
+                      <path d="M12 18.8v1.2" stroke-width="1.6" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <h3>Breath</h3>
+                </div>
+                <p>Breathwork practices to regulate the nervous system, soften stress, and restore inner clarity.</p>
+              </article>
+
+              <article class="jsr-method-card">
+                <div class="jsr-method-card-head">
+                  <div class="jsr-method-icon">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M7 5.5h10M7 18.5h10M8.5 8.5h7M8.5 11.9h7M8.5 15.3h4.8" stroke-width="1.6" stroke-linecap="round"/>
+                      <path d="M5 4.5a1.5 1.5 0 0 1 1.5-1.5h11A1.5 1.5 0 0 1 19 4.5v15A1.5 1.5 0 0 1 17.5 21h-11A1.5 1.5 0 0 1 5 19.5v-15Z" stroke-width="1.6" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3>Reflection</h3>
+                </div>
+                <p>Guided self-inquiry inspired by yoga philosophy and Ayurveda for more conscious living.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programmes Section -->
+    <!-- BRAND VALUES -->
+    <div 
+      </div>
+    </div>
+
+    <!-- BOTTOM CTA -->
+    <section class="jsr-benefits-section" id="jsrBenefitsSection">
+    <div class="jsr-benefits-shell">
+      <div class="jsr-benefits-head">
+        <div class="jsr-benefits-kicker">Experience & Benefits</div>
+        <h2 class="jsr-benefits-title"><span class="jsr-title-accent">What this practice</span> supports</h2>
+        <div class="jsr-benefits-divider"></div>
+        <p class="jsr-benefits-desc">
+          Not perfection. Not pressure. Just a steadier way of meeting yourself, your body, and your daily life with more awareness, calm, and clarity.
+        </p>
+      </div>
+
+      <div class="jsr-benefits-layout">
+        <div class="jsr-benefits-visual">
+          <div class="jsr-benefits-main">
+            <img decoding="async" src="https://jogaseberozvoje.cz/wp-content/uploads/2026/06/DSC_9459-2.jpg" alt="Practice support image">
+          </div>
+        </div>
+
+        <div class="jsr-benefits-right">
+          <div class="jsr-benefit-card">
+            <div class="jsr-benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20V7"></path>
+                <path d="M8.5 10.5c0-1.7 1.57-3 3.5-3s3.5 1.3 3.5 3c0 1.45-1.12 2.41-2.44 2.88"></path>
+                <path d="M9 15.2c.8.8 1.86 1.3 3 1.3 2.49 0 4.5-1.57 4.5-3.5"></path>
+              </svg>
+            </div>
+            <h3>Stress regulation</h3>
+            <p>Support your system in moving out of constant tension and into a calmer, steadier rhythm.</p>
+          </div>
+
+          <div class="jsr-benefit-card">
+            <div class="jsr-benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s-6-4.35-6-10a6 6 0 1 1 12 0c0 5.65-6 10-6 10Z"></path>
+                <circle cx="12" cy="11" r="2.5"></circle>
+              </svg>
+            </div>
+            <h3>Emotional clarity</h3>
+            <p>Feel what is true beneath the noise, so your choices begin to come from honesty rather than overwhelm.</p>
+          </div>
+
+          <div class="jsr-benefit-card">
+            <div class="jsr-benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.5 12a7.5 7.5 0 0 1 15 0"></path>
+                <path d="M7.5 12a4.5 4.5 0 0 1 9 0"></path>
+                <path d="M12 16h.01"></path>
+              </svg>
+            </div>
+            <h3>Nervous system balance</h3>
+            <p>Use breath and embodied awareness to build more resilience, softness, and internal stability.</p>
+          </div>
+
+          <div class="jsr-benefit-card">
+            <div class="jsr-benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="4" width="14" height="16" rx="2"></rect>
+                <path d="M9 9h6"></path>
+                <path d="M9 13h6"></path>
+              </svg>
+            </div>
+            <h3>Better boundaries</h3>
+            <p>Become more attuned to your limits, needs, and energy — and more able to honour them with calm confidence.</p>
+          </div>
+
+          <div class="jsr-benefit-card">
+            <div class="jsr-benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3c2.2 3.1 3.5 5.4 3.5 8A3.5 3.5 0 1 1 8.5 11c0-2.6 1.3-4.9 3.5-8Z"></path>
+              </svg>
+            </div>
+            <h3>Inner grounding</h3>
+            <p>Return to the body as a place of support, helping you feel less scattered and more anchored in yourself.</p>
+          </div>
+
+          <div class="jsr-benefit-card">
+            <div class="jsr-benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="4" width="14" height="16" rx="2"></rect>
+                <path d="M8.5 9h7"></path>
+                <path d="M8.5 13h7"></path>
+              </svg>
+            </div>
+            <h3>More conscious daily living</h3>
+            <p>Bring the practice beyond the mat, so presence, awareness, and self-connection start shaping everyday life.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+    <!-- BOTTOM CTA -->
+    <div class="kh-section">
+      <div class="kh-cta-box kh-reveal kh-delay-1">
+        <div class="kh-cta-grid">
+          <div>
+            <span class="kh-eyebrow" style="color:rgba(255,255,255,.78);">Ready to begin?</span>
+            <h2 class="kh-cta-title">Ready to begin?</h2>
+            <p class="kh-cta-copy">
+              The best first step is a Taster Session — 75 minutes to experience the work and see how it feels. No commitment required.
+            </p>
+            <p class="kh-cta-copy" style="margin-top:12px;">
+              Or if you prefer to start gently, download the free morning practice below.
+            </p>
+          </div>
+
+          <div class="kh-cta-actions">
+            <a href="contact.html" class="kh-btn kh-btn-primary">Book a Taster Session</a>
+            <a href="free-practice.html" class="kh-btn kh-btn-secondary">Get the Free Practice</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+  </section>
+  <!-- Footer -->
+  <footer class="jsr-footer-section" id="jsrFooterSection">
+    <div class="jsr-footer-orb one" aria-hidden="true"></div>
+    <div class="jsr-footer-orb two" aria-hidden="true"></div>
+
+    <div class="jsr-footer-shell">
+      <div class="jsr-footer-top">
+        <!-- Column 1 -->
+        <div class="jsr-footer-col">
+          <div class="jsr-footer-brand">
+            <a href="index.html" class="jsr-footer-logo" aria-label="Jóga seberozvoje Home">
+              <img src="https://jogaseberozvoje.cz/wp-content/uploads/2026/04/logo-removebg-preview.png" alt="Jóga seberozvoje Logo">
+            </a>
+            <p>
+              Yoga for personal growth through body, breath, and reflection.
+            </p>
+            <div class="jsr-footer-mini">
+              <span>Prague & Online</span>
+              <span>1:1 Sessions</span>
+              <span>Body · Breath · Reflection</span>
+            </div>
+            <div class="jsr-footer-social" aria-label="Social media links">
+              <a href="index.html" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H7v3h3v6h3v-6h3l1-3h-4v-2c0-.6.4-1 1-1z" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a href="https://instagram.com/jogaseberozvoje" target="_blank" rel="noopener" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="4.75" y="4.75" width="14.5" height="14.5" rx="4" stroke-width="1.7"/>
+                  <circle cx="12" cy="12" r="3.2" stroke-width="1.7"/>
+                  <circle cx="16.9" cy="7.1" r="0.9" fill="currentColor" stroke="none"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="jsr-footer-col">
+          <h3 class="jsr-footer-heading">Explore</h3>
+          <ul class="jsr-footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html#jsrAboutFinal">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="jsr-footer-col">
+          <h3 class="jsr-footer-heading">Journey</h3>
+          <ul class="jsr-footer-links">
+            <li><a href="about.html#jsrBenefitsSection">Free Practice</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="https://instagram.com/jogaseberozvoje" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="jsr-footer-col">
+          <h3 class="jsr-footer-heading">Connect</h3>
+          <ul class="jsr-footer-contact">
+            <li>
+              <span class="jsr-footer-contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M4 7.5 12 13l8-5.5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M5.5 5h13A1.5 1.5 0 0 1 20 6.5v11A1.5 1.5 0 0 1 18.5 19h-13A1.5 1.5 0 0 1 4 17.5v-11A1.5 1.5 0 0 1 5.5 5Z" stroke-width="1.7" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <a href="mailto:info@jogaseberozvoje.cz">info@jogaseberozvoje.cz</a>
+            </li>
+            <li>
+              <span class="jsr-footer-contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 20s6-5.4 6-10.2A6 6 0 1 0 6 9.8C6 14.6 12 20 12 20Z" stroke-width="1.7" stroke-linejoin="round"/>
+                  <circle cx="12" cy="9.8" r="2.2" stroke-width="1.7"/>
+                </svg>
+              </span>
+              <span>Prague, Czech Republic</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="jsr-footer-bottom">
+        <div class="jsr-footer-copy">© 2026 Jóga seberozvoje</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Newsletter Email Popup -->
+  <div id="yoga-email-popup" class="yoga-popup-overlay" style="display: none;">
+    <div class="yoga-popup-content">
+      <span class="yoga-popup-close" id="closeYogaPopupBtn">&times;</span>
+      
+      <!-- Left Image -->
+      <div class="yoga-popup-image" style="background-image: url('https://jogaseberozvoje.cz/wp-content/uploads/2026/06/316A9636_4_11zon-scaled-1_11zon-1.jpg');">
+        <div class="image-overlay"></div>
+      </div>
+      
+      <!-- Right Form -->
+      <div class="yoga-popup-form-container">
+        <h2>Join Our Yoga Community</h2>
+        <p>Subscribe to get exclusive yoga tips, updates, and wellness guides straight to your inbox.</p>
+        
+        <div class="forminator-custom-wrapper">
+          <form id="popup-newsletter-form" action="#" method="POST">
+            <div class="forminator-row">
+              <div class="forminator-field-email forminator-col forminator-col-12">
+                <div class="forminator-field">
+                  <label for="popup-email" class="forminator-label">Email Address</label>
+                  <input type="email" id="popup-email" name="email" required class="forminator-input" autocomplete="email" />
+                </div>
+              </div>
+            </div>
+            <div class="forminator-row forminator-row-last">
+              <div class="forminator-col">
+                <div class="forminator-field">
+                  <button type="submit" class="forminator-button forminator-button-submit">Submit</button>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <div class="wpr-stt-wrapper" id="backToTopBtn">
+    <div class="wpr-stt-btn">
+      <span class="wpr-stt-icon">
+        <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+          <path d="M240.971 130.524l194.343 194.343c9.373 9.373 9.373 24.569 0 33.941l-22.667 22.667c-9.357 9.357-24.522 9.375-33.901.04L224 227.495 69.255 381.516c-9.379 9.335-24.544 9.317-33.901-.04l-22.667-22.667c-9.373-9.373-9.373-24.569 0-33.941L207.03 130.525c9.372-9.373 24.568-9.373 33.941-.001z"></path>
+        </svg>
+      </span>
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
